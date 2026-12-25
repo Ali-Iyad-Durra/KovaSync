@@ -2,7 +2,7 @@
 
 <p align="center">
   <!-- ضع مسار أو رابط صورة/بانر KovaSync هنا -->
-  <img src="assets/KovaSync.png" width="60%" style="max-height: 460px; object-fit: cover; border-radius: 10px;" alt="KovaSync Preview" />
+  <img src="assets/KovaSync.png" width="45%" style="max-height: 460px; object-fit: cover; border-radius: 10px;" alt="KovaSync Preview" />
 </p>
 
 
