@@ -1,12 +1,8 @@
-# KovaSync
-Privacy-first Windows desktop agent with offline phonetic routing, context-aware shortcuts, and opt-in Gemini planning.
 <div align="center">
   <!-- ضع رابط أو مسار الصورة هنا -->
   <img src="assets/KovaSync.png" alt="KovaSync Banner" width="400" />
 
-  # KovaSync
-
-  **Local-first Windows desktop voice & gesture assistant — private and fast offline by default, with optional Gemini multi-step planning.**
+  
 </div>
 
 <h1 align="center">KovaSync</h1>
