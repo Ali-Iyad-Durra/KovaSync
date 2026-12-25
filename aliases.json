@@ -1,0 +1,16 @@
+{
+  "_comment": "Optional overrides. Kova Sync works without this file: installed apps are discovered automatically and built-in sites (youtube, github, chatgpt, google, ...) are always available. Add entries only for custom nicknames, scripts, or disambiguation.",
+  "aliases": {
+    "my music": "youtube",
+    "code": "github"
+  },
+  "overrides": [
+    {
+      "name": "Open Project Folder",
+      "phrases": ["open project folder", "my project"],
+      "action": "app",
+      "target": "explorer.exe",
+      "args": ["C:\\Projects"]
+    }
+  ]
+}

@@ -1,0 +1,979 @@
+{
+  "version": 1,
+  "scanned_at": "2026-12-24T22:25:59",
+  "platform": "win32",
+  "apps": [
+    {
+      "name": "7-Zip 25.01 (x64)",
+      "target": "C:\\Program Files\\7-Zip\\7zFM.exe",
+      "arguments": [],
+      "source": "registry",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "7-Zip File Manager",
+      "target": "C:\\Program Files\\7-Zip\\7zFM.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "7z",
+      "target": "C:\\Program Files\\7-Zip\\7z.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "7zFM",
+      "target": "C:\\Program Files\\7-Zip\\7zFM.exe",
+      "arguments": [],
+      "source": "app-paths",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "7zG",
+      "target": "C:\\Program Files\\7-Zip\\7zG.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Application Verifier (WOW)",
+      "target": "C:\\Windows\\SysWOW64\\appverif.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Application Verifier (X64)",
+      "target": "C:\\Windows\\System32\\appverif.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Audacity",
+      "target": "C:\\Program Files\\Audacity\\Audacity.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Audacity 3.7.8",
+      "target": "C:\\Program Files\\Audacity\\audacity.exe",
+      "arguments": [],
+      "source": "registry",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Blackmagic Proxy Generator Lite",
+      "target": "C:\\Program Files\\Blackmagic Design\\DaVinci Resolve\\Resolve.exe",
+      "arguments": [
+        "-pg"
+      ],
+      "source": "start-menu",
+      "working_dir": "C:\\Program Files\\Blackmagic Design\\DaVinci Resolve\\",
+      "url": ""
+    },
+    {
+      "name": "CapCut",
+      "target": "C:\\Users\\Ali\\AppData\\Local\\CapCut\\Apps\\CapCut.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "ChatGPT",
+      "target": "C:\\Program Files\\Google\\Chrome\\Application\\chrome_proxy.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "chrome",
+      "target": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "arguments": [],
+      "source": "app-paths",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Cloudflare One Client",
+      "target": "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\Cloudflare WARP.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "code",
+      "target": "C:\\Users\\Ali\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+      "arguments": [],
+      "source": "app-paths",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "ConfigSecurityPolicy",
+      "target": "C:\\Program Files\\Windows Defender\\ConfigSecurityPolicy.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "crashpad handler",
+      "target": "C:\\Program Files\\Audacity\\crashpad_handler.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Cursor",
+      "target": "C:\\Users\\Ali\\AppData\\Local\\Programs\\cursor\\Cursor.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "DaVinci Resolve",
+      "target": "C:\\Program Files\\Blackmagic Design\\DaVinci Resolve\\Resolve.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "C:\\Program Files\\Blackmagic Design\\DaVinci Resolve\\",
+      "url": ""
+    },
+    {
+      "name": "Debuggable Package Manager",
+      "target": "C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Developer Command Prompt for VS",
+      "target": "C:\\Windows\\System32\\cmd.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Developer PowerShell for VS",
+      "target": "C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "devenv",
+      "target": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\common7\\ide\\devenv.exe",
+      "arguments": [],
+      "source": "app-paths",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Discord",
+      "target": "C:\\Users\\Ali\\AppData\\Local\\Discord\\app-1.0.9251\\Discord.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "DlpUserAgent",
+      "target": "C:\\Program Files\\Windows Defender\\DlpUserAgent.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Documentation for Desktop Apps",
+      "target": "C:\\Program Files (x86)\\Windows Kits\\10\\Shortcuts\\DesktopAppsDocumentation.url",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "C:\\Program Files (x86)\\Windows Kits\\10\\",
+      "url": ""
+    },
+    {
+      "name": "Documentation for UWP Apps",
+      "target": "C:\\Program Files (x86)\\Windows Kits\\10\\Shortcuts\\UWPAppsDocumentation.url",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "C:\\Program Files (x86)\\Windows Kits\\10\\",
+      "url": ""
+    },
+    {
+      "name": "Epic Games Launcher",
+      "target": "C:\\Program Files\\Epic Games\\Launcher\\Portal\\Binaries\\Win64\\EpicGamesLauncher.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "C:\\Program Files\\Epic Games\\",
+      "url": ""
+    },
+    {
+      "name": "ExtExport",
+      "target": "C:\\Program Files\\Internet Explorer\\ExtExport.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "gameoverlayui64",
+      "target": "C:\\Program Files (x86)\\Steam\\gameoverlayui64.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Gemini",
+      "target": "C:\\Program Files\\Google\\Chrome\\Application\\chrome_proxy.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "GitHub",
+      "target": "C:\\Program Files\\Google\\Chrome\\Application\\chrome_proxy.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Google Chrome",
+      "target": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "IDLE (Python 3.14)",
+      "target": "C:\\Users\\Ali\\AppData\\Local\\Python\\pythoncore-3.14-64\\pythonw.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "IEDIAG",
+      "target": "C:\\Program Files\\Internet Explorer\\IEDIAGCMD.EXE",
+      "arguments": [],
+      "source": "app-paths",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "IEDIAGCMD",
+      "target": "C:\\Program Files\\Internet Explorer\\IEDIAGCMD.EXE",
+      "arguments": [],
+      "source": "app-paths",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "ieinstal",
+      "target": "C:\\Program Files\\Internet Explorer\\ieinstal.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "ielowutil",
+      "target": "C:\\Program Files\\Internet Explorer\\ielowutil.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "IEXPLORE",
+      "target": "C:\\Program Files\\Internet Explorer\\IEXPLORE.EXE",
+      "arguments": [],
+      "source": "app-paths",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "ImagingDevices",
+      "target": "C:\\Program Files\\Windows Photo Viewer\\ImagingDevices.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Inno Setup 7.1.1",
+      "target": "C:\\Users\\Ali\\AppData\\Local\\Programs\\Inno Setup 7\\ISIDE.exe",
+      "arguments": [],
+      "source": "registry",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Inno Setup Compiler",
+      "target": "C:\\Users\\Ali\\AppData\\Local\\Programs\\Inno Setup 7\\ISIDE.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Inno Setup Example Scripts",
+      "target": "C:\\Users\\Ali\\AppData\\Local\\Programs\\Inno Setup 7\\Examples",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "C:\\Users\\Ali\\AppData\\Local\\Programs\\Inno Setup 7",
+      "url": ""
+    },
+    {
+      "name": "Inno Setup FAQ",
+      "target": "C:\\Users\\Ali\\AppData\\Local\\Programs\\Inno Setup 7\\isfaq.url",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "C:\\Users\\Ali\\AppData\\Local\\Programs\\Inno Setup 7",
+      "url": ""
+    },
+    {
+      "name": "Inno Setup Revision History",
+      "target": "C:\\Users\\Ali\\AppData\\Local\\Programs\\Inno Setup 7\\whatsnew.htm",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "C:\\Users\\Ali\\AppData\\Local\\Programs\\Inno Setup 7",
+      "url": ""
+    },
+    {
+      "name": "installer",
+      "target": "C:\\Users\\Ali\\AppData\\Local\\unityhub-updater\\installer.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Microsoft Edge",
+      "target": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Microsoft Visual Studio Code (User)",
+      "target": "C:\\Users\\Ali\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+      "arguments": [],
+      "source": "registry",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Microsoft Visual Studio Installer",
+      "target": "C:\\Program Files (x86)\\Microsoft Visual Studio\\Installer\\setup.exe",
+      "arguments": [],
+      "source": "registry",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "MipDlp",
+      "target": "C:\\Program Files\\Windows Defender\\MipDlp.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "MpCmdRun",
+      "target": "C:\\Program Files\\Windows Defender\\MpCmdRun.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "MpCopyAccelerator",
+      "target": "C:\\Program Files\\Windows Defender\\MpCopyAccelerator.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "MpDefenderCoreService",
+      "target": "C:\\Program Files\\Windows Defender\\MpDefenderCoreService.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "msedge",
+      "target": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "arguments": [],
+      "source": "app-paths",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "mspaint",
+      "target": "C:\\Program Files\\WindowsApps\\Microsoft.Paint_11.2412.295.0_x64__8wekyb3d8bbwe\\PaintApp\\mspaint.exe",
+      "arguments": [],
+      "source": "app-paths",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "notepad",
+      "target": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsNotepad_11.2501.31.0_x64__8wekyb3d8bbwe\\Notepad\\Notepad.exe",
+      "arguments": [],
+      "source": "app-paths",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "NVIDIA App",
+      "target": "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\CEF\\NVIDIA App.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "OBS Studio",
+      "target": "C:\\Program Files\\obs-studio\\bin\\64bit\\obs64.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "pdfconverter",
+      "target": "C:\\Program Files\\PDFgear\\pdfconverter.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "pdfeditor",
+      "target": "C:\\Program Files\\PDFgear\\pdfeditor.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "PDFgear",
+      "target": "C:\\Program Files\\PDFgear\\PDFLauncher.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "PDFgear 2.1.16",
+      "target": "C:\\Program Files\\PDFgear\\PDFLauncher.exe",
+      "arguments": [],
+      "source": "registry",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "PDFgear on the Web",
+      "target": "https://www.pdfgear.com/",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": "https://www.pdfgear.com/"
+    },
+    {
+      "name": "PDFLauncher",
+      "target": "C:\\Program Files\\PDFgear\\PDFLauncher.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Proton VPN",
+      "target": "C:\\Program Files\\Proton\\VPN\\ProtonVPN.Launcher.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "py",
+      "target": "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.PythonManager_26.3.240.0_x64__3847v3x7pw1km\\py.exe",
+      "arguments": [],
+      "source": "app-paths",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "PyDoc (Python 3.14)",
+      "target": "C:\\Users\\Ali\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "pymanager",
+      "target": "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.PythonManager_26.3.240.0_x64__3847v3x7pw1km\\pymanager.exe",
+      "arguments": [],
+      "source": "app-paths",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "python",
+      "target": "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.PythonManager_26.3.240.0_x64__3847v3x7pw1km\\python.exe",
+      "arguments": [],
+      "source": "app-paths",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Python 3.14",
+      "target": "C:\\Users\\Ali\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Python 3.14 Manuals",
+      "target": "C:\\Users\\Ali\\AppData\\Local\\Python\\pythoncore-3.14-64\\Doc\\html\\index.html",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "C:\\Users\\Ali\\Documents",
+      "url": ""
+    },
+    {
+      "name": "Python 3.14.6",
+      "target": "C:\\Users\\Ali\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+      "arguments": [],
+      "source": "registry",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "python3",
+      "target": "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.PythonManager_26.3.240.0_x64__3847v3x7pw1km\\python3.exe",
+      "arguments": [],
+      "source": "app-paths",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "pythonw",
+      "target": "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.PythonManager_26.3.240.0_x64__3847v3x7pw1km\\pythonw.exe",
+      "arguments": [],
+      "source": "app-paths",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "pyw",
+      "target": "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.PythonManager_26.3.240.0_x64__3847v3x7pw1km\\pyw.exe",
+      "arguments": [],
+      "source": "app-paths",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "pywmanager",
+      "target": "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.PythonManager_26.3.240.0_x64__3847v3x7pw1km\\pywmanager.exe",
+      "arguments": [],
+      "source": "app-paths",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Rar",
+      "target": "C:\\Program Files\\WinRAR\\Rar.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "RarExtInstaller",
+      "target": "C:\\Program Files\\WinRAR\\RarExtInstaller.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Reference Documentation",
+      "target": "http://docs.oracle.com/javase/26/index.html",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": "http://docs.oracle.com/javase/26/index.html"
+    },
+    {
+      "name": "RegExt",
+      "target": "C:\\Program Files\\PDFgear\\RegExt.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Sample Desktop Apps",
+      "target": "C:\\Program Files (x86)\\Windows Kits\\10\\Shortcuts\\DesktopAppsSamples.url",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "C:\\Program Files (x86)\\Windows Kits\\10\\",
+      "url": ""
+    },
+    {
+      "name": "Sample UWP Apps",
+      "target": "C:\\Program Files (x86)\\Windows Kits\\10\\Shortcuts\\UWPAppsSamples.url",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "C:\\Program Files (x86)\\Windows Kits\\10\\",
+      "url": ""
+    },
+    {
+      "name": "SnippingTool",
+      "target": "C:\\Program Files\\WindowsApps\\Microsoft.ScreenSketch_11.2307.61.0_x64__8wekyb3d8bbwe\\SnippingTool\\SnippingTool.exe",
+      "arguments": [],
+      "source": "app-paths",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Steam",
+      "target": "C:\\Program Files (x86)\\Steam\\steam.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Steam Support Center",
+      "target": "http://support.steampowered.com/",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": "http://support.steampowered.com/"
+    },
+    {
+      "name": "steamerrorreporter",
+      "target": "C:\\Program Files (x86)\\Steam\\steamerrorreporter.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "steamerrorreporter64",
+      "target": "C:\\Program Files (x86)\\Steam\\steamerrorreporter64.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "steamsysinfo",
+      "target": "C:\\Program Files (x86)\\Steam\\steamsysinfo.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "streaming client",
+      "target": "C:\\Program Files (x86)\\Steam\\streaming_client.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "SVU Online Sessions Launcher",
+      "target": "C:\\Program Files (x86)\\SVU\\SVUSessionsLauncher\\SvuSessionLauncher.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "C:\\Program Files (x86)\\SVU\\SVUSessionsLauncher\\",
+      "url": ""
+    },
+    {
+      "name": "Telegram",
+      "target": "C:\\Users\\Ali\\AppData\\Roaming\\Telegram Desktop\\Telegram.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Telegram Desktop",
+      "target": "C:\\Users\\Ali\\AppData\\Roaming\\Telegram Desktop\\Telegram.exe",
+      "arguments": [],
+      "source": "registry",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Tools for Desktop Apps",
+      "target": "C:\\Program Files (x86)\\Windows Kits\\10\\Shortcuts\\DesktopAppsToolsDocumentation.url",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "C:\\Program Files (x86)\\Windows Kits\\10\\",
+      "url": ""
+    },
+    {
+      "name": "Tools for UWP Apps",
+      "target": "C:\\Program Files (x86)\\Windows Kits\\10\\Shortcuts\\UWPAppsToolsDocumentation.url",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "C:\\Program Files (x86)\\Windows Kits\\10\\",
+      "url": ""
+    },
+    {
+      "name": "UnRAR",
+      "target": "C:\\Program Files\\WinRAR\\UnRAR.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Visual Studio",
+      "target": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\devenv.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Visual Studio Code",
+      "target": "C:\\Users\\Ali\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Visual Studio Installer",
+      "target": "C:\\Program Files (x86)\\Microsoft Visual Studio\\Installer\\setup.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "wab",
+      "target": "C:\\Program Files\\Windows Mail\\wab.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "wabmig",
+      "target": "C:\\Program Files\\Windows Mail\\wabmig.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Windows App Cert Kit",
+      "target": "C:\\Program Files (x86)\\Windows Kits\\10\\App Certification Kit\\appcertui.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Windows PowerShell",
+      "target": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Windows PowerShell (x86)",
+      "target": "C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "Windows Software Development Kit",
+      "target": "C:\\WINDOWS\\explorer.exe",
+      "arguments": [
+        "\"C:\\Program Files (x86)\\Windows Kits\\10\\\""
+      ],
+      "source": "start-menu",
+      "working_dir": "C:\\Program Files (x86)\\Windows Kits\\10\\",
+      "url": ""
+    },
+    {
+      "name": "WindowsPackageManagerServer",
+      "target": "C:\\Program Files\\WindowsApps\\Microsoft.DesktopAppInstaller_1.26.509.0_x64__8wekyb3d8bbwe\\WindowsPackageManagerServer.exe",
+      "arguments": [],
+      "source": "app-paths",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "winget",
+      "target": "C:\\Program Files\\WindowsApps\\Microsoft.DesktopAppInstaller_1.26.509.0_x64__8wekyb3d8bbwe\\winget.exe",
+      "arguments": [],
+      "source": "app-paths",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "WinRAR",
+      "target": "C:\\Program Files\\WinRAR\\WinRAR.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "WinRAR 7.13 (64-bit)",
+      "target": "C:\\Program Files\\WinRAR\\WinRAR.exe",
+      "arguments": [],
+      "source": "registry",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "wmlaunch",
+      "target": "C:\\Program Files\\Windows Media Player\\wmlaunch.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "wmpconfig",
+      "target": "C:\\Program Files\\Windows Media Player\\wmpconfig.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "wmplayer",
+      "target": "C:\\Program Files\\Windows Media Player\\wmplayer.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "wmpnetwk",
+      "target": "C:\\Program Files\\Windows Media Player\\wmpnetwk.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "wmpnscfg",
+      "target": "C:\\Program Files\\Windows Media Player\\wmpnscfg.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "wmprph",
+      "target": "C:\\Program Files (x86)\\Windows Media Player\\wmprph.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "wmpshare",
+      "target": "C:\\Program Files (x86)\\Windows Media Player\\wmpshare.exe",
+      "arguments": [],
+      "source": "common-apps",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "wt",
+      "target": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.18.10301.0_x64__8wekyb3d8bbwe\\wt.exe",
+      "arguments": [],
+      "source": "app-paths",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "x64 Native Tools Command Prompt for VS",
+      "target": "C:\\Windows\\System32\\cmd.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "x64 x86 Cross Tools Command Prompt for VS",
+      "target": "C:\\Windows\\System32\\cmd.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "x86 Native Tools Command Prompt for VS",
+      "target": "C:\\Windows\\System32\\cmd.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "x86 x64 Cross Tools Command Prompt for VS",
+      "target": "C:\\Windows\\System32\\cmd.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    },
+    {
+      "name": "YouTube",
+      "target": "C:\\Program Files\\Google\\Chrome\\Application\\chrome_proxy.exe",
+      "arguments": [],
+      "source": "start-menu",
+      "working_dir": "",
+      "url": ""
+    }
+  ]
+}
