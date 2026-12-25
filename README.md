@@ -1,6 +1,12 @@
 <h1 align="center">KovaSync</h1>
 
 <p align="center">
+  <!-- ضع مسار أو رابط صورة/بانر KovaSync هنا -->
+  <img src="assets/KovaSync.png" width="60%" style="max-height: 460px; object-fit: cover; border-radius: 10px;" alt="KovaSync Preview" />
+</p>
+
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=38BDF8&center=true&vCenter=true&width=640&lines=Offline-First.+Online+Opt-In.;Voice+%26+Gesture+Desktop+Assistant;Live+Window+Context+%7C+Gemini+Multi-Step+Agent;CodeShift+Studio+%E2%80%94+KovaSync" alt="Typing SVG" />
 </p>
 
@@ -24,10 +30,6 @@
   <img src="https://img.shields.io/badge/ai-Gemini%20API%20(Opt--In)-0ea5e9?style=flat-square" alt="AI" />
 </p>
 
-<p align="center">
-  <!-- ضع مسار أو رابط صورة/بانر KovaSync هنا -->
-  <img src="assets/KovaSync.png" width="60%" style="max-height: 460px; object-fit: cover; border-radius: 10px;" alt="KovaSync Preview" />
-</p>
 
 ---
 
