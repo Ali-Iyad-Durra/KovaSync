@@ -1,126 +1,125 @@
-# Kova Sync
+<h1 align="center">KovaSync</h1>
 
-A luxury dark desktop control utility by **Codeshift Studio**. Speak naturally
-("open youtube", "open notepad", "open my browser") and Kova Sync figures out
-which app, site, or system target you mean — no per-app `config.json` setup.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=38BDF8&center=true&vCenter=true&width=640&lines=Offline-First.+Online+Opt-In.;Voice+%26+Gesture+Desktop+Assistant;Live+Window+Context+%7C+Gemini+Multi-Step+Agent;CodeShift+Studio+%E2%80%94+KovaSync" alt="Typing SVG" />
+</p>
 
-## How it works
+<p align="center">
+  A local-first Windows desktop voice & gesture assistant built with Python and PyQt under CodeShift Studio — fast and private offline by default, with optional Gemini multi-step planning and live desktop context.
+</p>
 
-1. **App discovery** — `core/app_indexer.py` scans Start Menu `.lnk`/`.url`
-   shortcuts, registry App Paths / installed software, and common install
-   folders, resolving real executables and arguments. Results are cached in
-   `data/app_index.json` and can be refreshed from **Rescan Apps** in Voice
-   Tracking.
-2. **Built-in targets** — `core/targets.py` ships web targets (`youtube`,
-   `github`, `chatgpt`, `google`, `gmail`, `maps`, ...), system targets
-   (default browser, File Explorer, Calculator, Settings, Notepad, Paint,
-   Terminal, Task Manager, Control Panel), and Windows shell surfaces
-   (`Start Menu`, `Taskbar`, `Desktop`, `Task View`, `Quick Settings`,
-   `Notifications`, `Virtual Desktop`, `Lock Screen`, plus Display/Sound/
-   Network/Wi-Fi/Bluetooth/Power settings pages) out of the box, with English
-   and Arabic aliases.
-3. **Intent parsing** — `core/intent_engine.py` normalizes speech (case,
-   punctuation, fillers like "please"/"my", multilingual verbs such as
-   `open`/`launch`/`start`/`افتح`/`شغّل`/`ouvrir`/`öffne`/`abrir`/`aç`/`открой`),
-   extracts `(action, target)`, and fuzzy-matches with confidence scores.
-4. **Execution** — `core/dispatcher.py` launches URLs via the default browser,
-   resolves executables through absolute path, `PATH`, and Windows App Paths,
-   opens `.lnk`/`.url`/settings targets safely, opens Windows shell surfaces
-   via `core/system_controller.py` (shell URIs and `user32` key chords through
-   `ctypes`), and uses non-blocking `subprocess.Popen` for executables. The
-   system controller also handles virtual desktops, window management, and
-   power actions (destructive power actions require explicit confirmation). Closing
-   an app prefers a graceful window message (`WM_CLOSE`) before falling back
-   to `taskkill`; protected system processes remain blocked. Failures log the
-   exact exception, resolved target, and confidence to the console/log and the UI.
+<p align="center">
+  <a href="#-key-features">Features</a> ·
+  <a href="#-getting-started">Getting Started</a> ·
+  <a href="#-project-structure">Structure</a> ·
+  <a href="#-system-info">System Info</a>
+</p>
 
-High-confidence matches execute immediately. Ambiguous or weak matches show
-up to three clickable candidates in the Voice Tracking panel.
+<p align="center">
+  <img src="https://img.shields.io/badge/release-v1.0-111827?style=flat-square" alt="Release" />
+  <img src="https://img.shields.io/badge/stack-Python%20%7C%20PyQt%20%7C%20Win32-1f2937?style=flat-square" alt="Tech Stack" />
+  <img src="https://img.shields.io/badge/mode-Offline--First-1e293b?style=flat-square" alt="Mode" />
+  <br />
+  <img src="https://img.shields.io/badge/studio-CodeShift%20Studio-0078D4?style=flat-square" alt="Studio" />
+  <img src="https://img.shields.io/badge/ai-Gemini%20API%20(Opt--In)-0ea5e9?style=flat-square" alt="AI" />
+</p>
 
-## Features
+<p align="center">
+  <!-- ضع مسار أو رابط صورة/بانر KovaSync هنا -->
+  <img src="assets/banner.png" width="100%" style="max-height: 460px; object-fit: cover; border-radius: 10px;" alt="KovaSync Preview" />
+</p>
 
-- Dark, rounded PySide6 landing page with **Hand Tracking** and **Voice
-  Tracking** cards, hover elevation/glow, and **Codeshift Studio** footer.
-- Language switcher: English (default), Arabic (full RTL), French, German,
-  Spanish, Turkish, Russian, Chinese.
-- System tray: restore, pause/resume, switch modes, back home, exit. Closing
-  hides to tray and pauses active hardware.
-- Strict resource isolation: OpenCV camera only in Hand Tracking; microphone
-  only in Voice Tracking, on a background thread that stops promptly.
-- Modular gesture hook in `modes/hand_mode.py` for the next phase.
+---
 
-## Project layout
+## ✨ Key Features
 
-```text
-KovaSync/
-├── main.py
-├── config.json              # optional settings + empty legacy commands
-├── aliases.json             # optional nicknames/overrides
-├── requirements.txt
-├── core/
-│   ├── app_indexer.py       # Windows Start Menu/registry app discovery + cache
-│   ├── targets.py           # built-in web and system targets
-│   ├── intent_engine.py     # normalization, parsing, fuzzy resolution
-│   ├── dispatcher.py        # safe Windows execution + logging
-│   ├── system_controller.py # native Windows controls (surfaces, windows, power)
-│   ├── config.py            # config + optional aliases/overrides
-│   └── actions.py           # compatibility facade for old imports
-├── locales/translations.py  # 8 locales with key parity
-├── modes/hand_mode.py       # camera capture + gesture pipeline hook
-├── modes/voice_mode.py      # non-blocking mic + recognition
-├── ui/                      # landing, hand, voice, components, icons, tray
-├── data/app_index.json      # generated app cache
-└── tests/                   # unit + offscreen UI tests
-```
+- 🎙️ **Offline-First Routing Engine:** Zero network calls by default using local rules, aliases, and live window matching — with an explicit `offline` / `online` switch in Settings.
+- 🧠 **Opt-In Gemini Multi-Step Agent:** When Online mode is enabled, Gemini receives live desktop context (active foreground window + open windows) and short-term session memory to execute multi-step plans and concise replies.
+- 🪟 **Live Window & Phonetic Matching:** Enumerates visible top-level Windows processes (title, process name, PID) with Arabic/Latin phonetic matching so natural phrasing resolves to real open windows.
+- ⌨️ **Focus-Before-Shortcut Safety:** Allowlisted, non-destructive shortcuts (`new_tab` → `Ctrl+T`, `close_tab` → `Ctrl+W`, `refresh` → `Ctrl+R`) automatically focus a matching window first instead of falling back to random searches.
+- 🛡️ **Strict Guardrails (`PROTECTED_PROCESSES`):** Graceful `WM_CLOSE` window management only — no blind force-kills or arbitrary shell execution. Clearly surfaces `permission_denied` / `admin required` on elevated windows (UIPI).
+- 🏝️ **Dynamic Island & Multi-Locale UI:** Compact floating pill showing live status (`Offline · Local`, `Online · Gemini`, or fallback reason) and full parity across 8 locales.
+- 📦 **Portable `--onedir` Build:** Packaged cleanly with PyInstaller into `dist\KovaSync\KovaSync.exe` for quick sharing and standalone testing.
 
-## Run
+---
 
-```powershell
+| Component | Status |
+| :--- | :--- |
+| **Offline Intent Engine** | ![Offline](https://geps.dev/progress/100?label=Ready&color=0078D4) |
+| **Gemini Agent & Context** | ![Gemini](https://geps.dev/progress/95?label=Active&color=0ea5e9) |
+| **Safety & UI Smoke Tests** | ![Tests](https://geps.dev/progress/100?label=Passing&color=38bdf8) |
+
+---
+
+## 🚀 Getting Started
+
+### Option 1: Portable Build (`dist\KovaSync`)
+1. Download or extract the `KovaSync` folder from the release archive.
+2. Keep `KovaSync.exe` alongside its bundled dependencies in the same folder.
+3. Run `KovaSync.exe`.
+
+### Option 2: Run / Build from Source
+
+```bash
+git clone [https://github.com/Ali-Iyad-Durra/KovaSync.git](https://github.com/Ali-Iyad-Durra/KovaSync.git)
+cd KovaSync
 python -m pip install -r requirements.txt
 python main.py
 ```
 
-## Voice examples
+To rebuild the portable `--onedir` executable:
 
-- `open youtube`, `open github`, `open chatgpt`, `open google`
-- `open my browser`
-- `open notepad`, `open calculator`, `open settings`, `open file explorer`
-- `open start menu`, `open taskbar`, `open task view`, `open quick settings`,
-  `open notifications`, `open virtual desktop`, `show desktop`, `open lock screen`
-- `open display settings`, `open sound settings`, `open network settings`,
-  `open wifi`, `open bluetooth`, `open power`
-- Arabic: `افتح قائمة ابدأ`, `افتح شريط المهام`, `افتح الإشعارات`,
-  `أغلق مدير المهام`
-- `close task manager` / `close task manager window` (graceful window close)
-- `open <any installed Start Menu app>`
-- `search for best coffee in istanbul`
-- `please open my music` (with the optional alias in `aliases.json`)
-
-### Optional aliases / overrides
-
-`aliases.json` (and `aliases` / `overrides` in `config.json`) are optional.
-Use them for custom nicknames, scripts, or disambiguation:
-
-```json
-{
-  "aliases": { "my music": "youtube" },
-  "overrides": [
-    {
-      "name": "Open Project Folder",
-      "phrases": ["open project folder"],
-      "action": "app",
-      "target": "explorer.exe",
-      "args": ["C:\\Projects"]
-    }
-  ]
-}
+```bash
+python -m PyInstaller --noconfirm --clean KovaSync.spec
 ```
 
-Shell actions remain opt-in via `"allow_shell_commands": true` in
-`config.json` and are restricted to a small safe allowlist.
+---
 
-## Adding gesture controls
+## 🛠️ Tech Stack
 
-Implement `GesturePipeline.process(frame)` in `modes/hand_mode.py` (returns a
-`GestureEvent | None`), pass it to `CameraWorker(config, gesture_pipeline=...)`,
-and plug launch logic into `on_gesture(event)`. No UI view needs to change.
+- **Core:** Python 3, Win32 API (`ctypes` / window enumeration), stdlib `urllib` & `json`
+- **UI:** PyQt Dynamic Island overlay & multi-locale Settings page (8 locales)
+- **AI Integration:** Google Gemini API (opt-in `online` routing with automatic local fallback)
+- **Packaging:** PyInstaller (`--onedir`, `--windowed`)
+
+---
+
+## 📁 Project Structure
+
+```text
+KovaSync/
+├── main.py                  # Application entry point
+├── core/                    # Config, IntentEngine, GeminiRouter, Dispatcher, SystemController
+├── ui/                      # Dynamic Island, SettingsPage & MainWindow
+├── locales/                 # 8-language translations with full key parity
+├── tests/                   # Unit tests (llm_routing, dynamic_island) & ui_smoke.py
+├── assets/                  # App icon (.ico / .png) & preview banner
+└── README.md
+```
+
+---
+
+## 💻 System Info
+
+```ansi
+[2;36m        ╭─────────────────╮        [0m  [1;36mAli@CodeShift-KovaSync[0m
+[2;36m        │   ∿∿  KovaSync  │        [0m  -----------------------
+[2;36m        ╰─────────────────╯        [0m  [1;34mApp:[0m KovaSync v1.0
+[2;36m                                   [0m  [1;34mMode:[0m Offline-First / Online Opt-In
+[2;36m        [OK] Local Index           [0m  [1;34mEngine:[0m IntentEngine + GeminiRouter
+[2;36m        [OK] Safe WM_CLOSE         [0m  [1;34mUI:[0m PyQt Dynamic Island (8 Locales)
+[2;36m        [OK] PyInstaller Build     [0m  [1;34mSecurity:[0m PROTECTED_PROCESSES Locked
+```
+
+---
+
+## 👨‍💻 Author
+
+Developed by **Ali Iyad Durra** — **CodeShift Studio**
+
+- GitHub: [@Ali-Iyad-Durra](https://github.com/Ali-Iyad-Durra)
+- LinkedIn: [ali-durra](https://www.linkedin.com/in/ali-durra)
+
+---
+
+> “Offline by default, smart when you opt in — and it still refuses to kill `explorer.exe`.” 😄
